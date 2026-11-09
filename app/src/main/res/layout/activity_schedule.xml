@@ -106,13 +106,8 @@
             android:id="@+id/calendarView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:dateTextAppearance="@android:style/TextAppearance.Material.Body1"
             android:firstDayOfWeek="2"
-            android:focusedMonthDateColor="@color/schedule_text_primary"
-            android:selectedWeekBackgroundColor="@color/schedule_primary_soft"
-            android:showWeekNumber="false"
-            android:unfocusedMonthDateColor="@color/schedule_text_secondary"
-            android:weekSeparatorLineColor="@color/schedule_divider" />
+            android:showWeekNumber="false" />
     </com.google.android.material.card.MaterialCardView>
 
     <LinearLayout
@@ -200,8 +195,10 @@
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar3"
         android:layout_width="0dp"
-        android:layout_height="70dp"
+        android:layout_height="64dp"
         android:background="@drawable/toolbar_border"
+        app:contentInsetEnd="0dp"
+        app:contentInsetLeft="0dp"
         app:contentInsetStart="0dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -267,6 +264,8 @@
                 android:padding="16dp"
                 android:scaleType="fitCenter"
                 android:src="@drawable/ic_profile" />
+
         </LinearLayout>
+
     </androidx.appcompat.widget.Toolbar>
 </androidx.constraintlayout.widget.ConstraintLayout>

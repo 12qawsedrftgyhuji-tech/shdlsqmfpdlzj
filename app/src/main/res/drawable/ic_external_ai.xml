@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- 다른 앱의 화면을 나타내는 모니터 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M39,28 L39,33 Q39,35 37,35 L7,35 Q5,35 5,33 L5,11 Q5,9 7,9 L26,9" />
+
+    <!-- 화면 받침대 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M22,35 L22,41 M14,41 L30,41" />
+
+    <!-- 화면 속 도움말 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M12,20 L22,20 M12,26 L28,26" />
+
+    <!-- AI 도움을 나타내는 반짝임 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,3 L38,12 L47,15 L38,18 L35,27 L32,18 L23,15 L32,12 Z" />
+
+</vector>
